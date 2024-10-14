@@ -12,12 +12,6 @@ Adding many new subtle details through particles and a few sounds. All of which 
 
 ---
 
-|Table of Contents|
-|-----------------|
-|[F.A.Q](#-faq)|
-|[Client Features](#list-of-client-side-features)|
-|[Client Server Features](#list-of-server-and-client-features)|
-
 ### 📚 F.A.Q
 **Q:** Can XYZ feature be disabled?
 <br>
@@ -33,6 +27,7 @@ Adding many new subtle details through particles and a few sounds. All of which 
 |Name|Description|Screenshot|
 |----|-----------|----------|
 |Sleeping Zs|When a mob is sleeping it will spawn Z particles that float up. In vanilla, this includes players, villagers, and foxes, but cats and bats have also been included. Bats have a special variation of this effect that causes the Zs to fall rather than float because they hang upside down|![Sleeping Zs](https://github.com/user-attachments/assets/d0f8c686-c7ad-401d-9b45-03e2bb5c3ee6)|
+|Sparks|Effected blocks: Campfires, torches, candles, candle cakes, furnaces, and fire. In the case of campfires, this replaces the normal lava sparks effect|![Sparks](https://github.com/user-attachments/assets/fab8c5fa-6aff-4169-b9b4-7d1cddd0d2aa)|
 
 ### List of server and client features
 These features require the mod to be on both the client and the server.
