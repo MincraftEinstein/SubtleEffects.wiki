@@ -21,6 +21,10 @@ Adding many new subtle details through particles and a few sounds. All of which 
 <br>
 **A:** Yes, the mod does not need to be installed on the client to join
 
+**Q:** Does this mod work with Fancy Block Particles, Particle Core, Visuality, or Particular?
+<br>
+**A:** Yes
+
 ---
 
 ### List of client side features
@@ -28,6 +32,13 @@ Adding many new subtle details through particles and a few sounds. All of which 
 |----|-----------|----------|
 |Sleeping Zs|When a mob is sleeping it will spawn Z particles that float up. In vanilla, this includes players, villagers, and foxes, but cats and bats have also been included. Bats have a special variation of this effect that causes the Zs to fall rather than float because they hang upside down|![Sleeping Zs](https://github.com/user-attachments/assets/d0f8c686-c7ad-401d-9b45-03e2bb5c3ee6)|
 |Sparks|Effected blocks: Campfires, torches, candles, candle cakes, furnaces, and fire. In the case of campfires, this replaces the normal lava sparks effect|![Sparks](https://github.com/user-attachments/assets/fab8c5fa-6aff-4169-b9b4-7d1cddd0d2aa)|
+|Glowstone Dust||![Glowstone Dust](https://github.com/user-attachments/assets/0d357afd-1465-43e2-be4e-95598e4e3941)|
+|Redstone Dust||![Redstone Dust](https://github.com/user-attachments/assets/7628890f-faaa-4ebe-a7be-8b622b43ea50)|
+|Chicken Feathers|When a chicken is hit a poof of features appears|![Chicken Feathers](https://github.com/user-attachments/assets/128b4638-2e94-4527-a8a1-20e331397fae)|
+|Parrot Feathers|When a parrot is hit a poof of features matching the parrot type appears|![Blue Green Parrot Feathers](https://github.com/user-attachments/assets/4262cb82-31c3-4c1e-8d2e-c39f6f5eb787)![Blue Parrot Feathers](https://github.com/user-attachments/assets/683851ca-5d1f-42a9-8f92-367dfde581f7)![Red Parrot Feathers](https://github.com/user-attachments/assets/86310854-6dd9-4a08-844a-e76ee5734d33)![Gray Parrot Feathers](https://github.com/user-attachments/assets/4cee29e5-08d5-40ac-b079-b0267a2841d9)|
+
+
+<br><hr>
 
 ### List of server and client features
 These features require the mod to be on both the client and the server.
