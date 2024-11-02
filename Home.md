@@ -38,6 +38,8 @@ Adding many new subtle details through particles and a few sounds. All of which 
 |Parrot Feathers|When a parrot is hit a poof of feathers matching the parrot type appears|![Blue Green Parrot Feathers](https://github.com/user-attachments/assets/4262cb82-31c3-4c1e-8d2e-c39f6f5eb787)![Blue Parrot Feathers](https://github.com/user-attachments/assets/683851ca-5d1f-42a9-8f92-367dfde581f7)![Red Parrot Feathers](https://github.com/user-attachments/assets/86310854-6dd9-4a08-844a-e76ee5734d33)![Gray Parrot Feathers](https://github.com/user-attachments/assets/0581e805-0358-4044-8776-72c5b76f1a39)![Green Parrot Feathers](https://github.com/user-attachments/assets/fc09b2b2-d703-4b6e-b41e-542b7d9d1a35)|
 |Allay Magic||![Allay Magic](https://github.com/user-attachments/assets/51ffeb89-94a6-442a-a74c-b6a68e16e2ec)|
 |Vex Magic|The particles turn red when the vex is charging|![Vex Magic](https://github.com/user-attachments/assets/a5c96ad1-bcb9-4e22-85ea-2b8d794e4997)|
+|Amethyst Sparkles||![Amethyst Sparkles](https://github.com/user-attachments/assets/7405a055-d8c7-4e08-9a21-df8791887c58)|
+
 
 <br><hr>
 
