@@ -1,0 +1,13 @@
+# Sounds
+
+| Name                   | Description                                                                                                                                                                                                     |
+|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Snoring                | Comes in 2 variants, one for players and one for villagers. Played when a player/villager is asleep at the same time as the Z particles start spawning                                                          |
+| Stomach Growling       | By default this is played when the player has 3 hunger. Great for reminding you to eat                                                                                                                          |
+| Heartbeat              | Much like the stomach growling sound, this is played, by default, when the player has 3 hearts. Great for reminding you to back off if you weren't paying attention to your health                              |
+| Slime Block Bouncing   | When landing on a slime block the slime squish sound is played, if the fall was less than 4 blocks the small slime squish sound is played instead                                                               |
+| Entity Burning         | Occasionally when an entity is on fire/burning the vanilla fire extinguish sound is played to give the felling that the entity is burning up                                                                    |
+| Leaves Decay           | When leaves decay/despawn their break sound is played. This happens along side the destroy particle effects and requires the mod to be installed on the server                                                  |
+| Farmland Destroy       | When farm land is destroyed either from being trampled or by drying out then the break sound is played. This happens along side the destroy particle effects and requires the mod to be installed on the server |
+| Amethyst Cluster Chime | Randomly played by amethyst clusters and large amethyst buds. Meant to provide more ambiences to geodes and can even help in finding them underground                                                           |
+| Campfire Sizzle        | Played when cooking food on a campfire too give the effect of the food actually cooking, like bacon in a frying pan                                                                                             |

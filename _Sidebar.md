@@ -1,6 +1,6 @@
-### Table of Contents
+### Pages
 
-- [F.A.Q](Home#-faq)
-- [Client Features](Home#list-of-client-side-features)
-- [Client Server Features](Home#list-of-server-and-client-features)
+- [Home](Home)
+- [Particles](Particles)
+- [Sounds](Sounds)
   <br><br>
