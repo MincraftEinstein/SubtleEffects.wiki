@@ -1,6 +1,4 @@
-### Pages
-
-<hr>
+## Pages
 
 - [Home](Home)
 - [Particles](Particles)
