@@ -33,5 +33,5 @@ If you find that a feature cannot be disabled please report it as a bug
 <br>
 **A:** Yes, suggestions and feedback in general is much appreciated.
 You can provide feedback/suggestions in a GitHub issue, in the CurseForge comments, or on my Discord Server.
-Please keep in mind that providing feedback or suggestions doesn't mean they will be acted upon,
-but I will at least try to reply
+Please try to keep your suggestions somewhat minecraft-y feeling, e.g. no blood.
+Please also try not to suggest things that multiple other mods implement, such as rain ripples.
