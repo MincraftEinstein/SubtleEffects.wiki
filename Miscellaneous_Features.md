@@ -6,12 +6,19 @@
 - Completely transparent particles are also culled. This can, however, cause problems with particles from other mods,
   such as Particular's falling leaves
 - Particles now have a render distance config that will prevent rendering particles a certain number of chunks away
-  (defaults to 5). Certain particles will ignore this config depending on how they are spawned in the world such as campfire smoke
+  (defaults to 5). Certain particles will ignore this config depending on how they are spawned in the world such as
+  campfire smoke
 
 ## Mob Skull Shaders
 
 Wearing a mob skull on your head will apply the [spectator mob view](https://minecraft.wiki/w/Spectator#Mob_view)
 shader, which currently is only for the creeper.
+
+## Changes to Name Tag Rendering
+
+Name tags now render at the top of an entity's head when it's in bed, rather than above the entity.
+This is so that it doesn't get in the way of snoring particles. This mainly affects the players and villagers, but could
+affect other entities.
 
 ## Biome Color Water Particles Resource Pack
 

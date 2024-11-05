@@ -19,7 +19,7 @@ be mainly client-sided, but there are a few features that require server access 
 **Q:** Can XYZ feature be disabled?
 <br>
 **A:** Yes, all features can be disabled in the config menu.
-If you find that a feature cannot be disabled please report it as a bug
+If you find that a feature/change cannot be disabled please report it as a bug
 
 **Q:** Can vanilla clients or clients without the mod join if the mod is installed on the server?
 <br>
