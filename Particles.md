@@ -1,9 +1,9 @@
 # Particles
 
-## List of server and client features
+## Server Client Features
 
-These features require the mod to be on both the client and the server.
-This does not apply to single player as the mod is always on the client and server
+These features require the mod to be installed on both the client and the server to work.
+This does not apply to single player as the mod is always on the client and server, so these effects will always be present.
 
 | Name                         | Description                                                                                                                                                                                | Screenshot                                                                                                                                              |
 |------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -19,7 +19,9 @@ This does not apply to single player as the mod is always on the client and serv
 
 <br>
 
-## List of client side features
+## Client Features
+
+These are effects that will work anywhere as they don't require the server.
 
 [//]: # (TODO anvil and grindstone use sparks)
 
