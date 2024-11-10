@@ -12,7 +12,8 @@
 ## Mob Skull Shaders
 
 Wearing a mob skull on your head will apply the [spectator mob view](https://minecraft.wiki/w/Spectator#Mob_view)
-shader, which currently is only for the creeper.
+shader.
+This effect is applied to the Creeper head and the Ender Dragon head
 
 ## Changes to Name Tag Rendering
 
