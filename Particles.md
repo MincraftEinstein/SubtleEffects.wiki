@@ -1,5 +1,3 @@
-# Particles
-
 ## Server Client Features
 
 These features require the mod to be installed on both the client and the server to work.

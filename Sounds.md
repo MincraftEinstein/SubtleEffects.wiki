@@ -1,5 +1,3 @@
-# Sounds
-
 | Name                   | Description                                                                                                                                                                                                     |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Snoring                | Comes in 2 variants, one for players and one for villagers. Played when a player/villager is asleep at the same time as the Z particles start spawning                                                          |

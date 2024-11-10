@@ -1,5 +1,3 @@
-# Miscellaneous Features
-
 ## Particle Culling
 
 - Particles not on screen will be culled (prevented from rendering)
