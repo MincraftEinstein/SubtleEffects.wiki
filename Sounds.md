@@ -9,3 +9,4 @@
 | Farmland Destroy       | When farm land is destroyed either from being trampled or by drying out then the break sound is played. This happens along side the destroy particle effects and requires the mod to be installed on the server |
 | Amethyst Cluster Chime | Randomly played by amethyst clusters and large amethyst buds. Meant to provide more ambiences to geodes and can even help in finding them underground                                                           |
 | Campfire Sizzle        | Played when cooking food on a campfire too give the effect of the food actually cooking, like bacon in a frying pan                                                                                             |
+| Egg Smash              | A thrown egg hitting something will cause an egg break sound to play                                                                                                                                            |
