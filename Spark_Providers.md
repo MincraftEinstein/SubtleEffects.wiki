@@ -82,8 +82,10 @@ If the preset is set to `custom` then the following additional elements can also
 
 <br>
 
-`box` An element containing two lists of exactly three doubles. Each double represents the XYZ coordinates in pixels
-relative to the block that will be used for the start and end positions of the box that the particles are spawned in
+`box` An element containing two lists of exactly three doubles. Each double represents the XYZ coordinates in blocks,
+relative to the spawning block, that will be used for the start and end positions of the box that the particles are
+spawned in. To specify pixels, multiply the number of pixels you want times 0.0625, which is the result of dividing 1 by
+16 pixels, 1 being a single block and 16 being the default number of pixels in block.
 
 ```json
 {
@@ -92,7 +94,7 @@ relative to the block that will be used for the start and end positions of the b
     "preset": "custom",
     "box": {
       "min": [0, 0, 0],
-      "max": [16, 16, 16]
+      "max": [1, 1, 1]
     }
   }
 }
