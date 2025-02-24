@@ -60,18 +60,21 @@ of
 }
 ```
 
-Additionally, you can add a list called `colors`, which takes a decimal representation of a color, from which a random
-color will be selected for every particle. `colors` may also be a string of either `soul` or `default`
+Additionally, you can add a list called `colors`, which takes either an array of exactly three floats or a decimal
+representation of a color, from which a random color will be selected for every particle.
+Both entry types can even be used simultaneously.
+May also be a string of either `soul` or `default`
 
 If the preset is set to `custom` then the following additional elements can also be added
 
-<br>
+`count` An integer or [Int Provider](https://minecraft.wiki/w/Configured_feature/int_provider)
+specifying the number of particles spawned at a time
 
-`count` The number of particles spawned at a time
+`spark` The [Spark Type](#Spark_Type) to use.
 
-<br>
+`chance` A float from 0 to 1 of the chance that particles will be spawn during a random game tick
 
-`spark` The type of spark to use.
+<a name="Spark_Type"></a>**Spark Types**
 
 | Name         |                                  |
 |--------------|----------------------------------|
@@ -79,8 +82,6 @@ If the preset is set to `custom` then the following additional elements can also
 | `long_life`  | Floats up. Lasts about 2 seconds |
 | `floating`   | Will float in the air            |
 | `metal`      | Has gravity                      |
-
-<br>
 
 `box` An element containing two lists of exactly three doubles. Each double represents the XYZ coordinates in blocks,
 relative to the spawning block, that will be used for the start and end positions of the box that the particles are
