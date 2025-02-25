@@ -8,7 +8,8 @@ for this effect
 {
   "item": {
     "id": "minecraft:diamond_helmet"
-  }
+  }, 
+  ...
 }
 ```
 
@@ -24,7 +25,8 @@ available
     "components": {
       "custom_name": "{\"text\": \"Cool Helmet\"}"
     }
-  }
+  },
+  ...
 }
 ```
 
