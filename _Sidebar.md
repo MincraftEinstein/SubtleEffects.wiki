@@ -3,10 +3,10 @@
 - [Home](Home)
 - [Particles](Particles)
 - [Sounds](Sounds)
-- [Miscellaneous Features](Miscellaneous_Features)
+- [Miscellaneous Features](Miscellaneous-Features)
 
 **Resource Packs**
 
-- [Spark Providers](Spark_Providers)
-- [Mob Skull Shaders](Mob_Skull_Shaders)
+- [Spark Providers](Spark-Providers)
+- [Mob Skull Shaders](Mob-Skull-Shaders)
   <br><br>
