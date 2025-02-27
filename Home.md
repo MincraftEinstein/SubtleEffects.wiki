@@ -39,3 +39,7 @@ If you find that a feature/change cannot be disabled please report it as a bug
 You can provide feedback/suggestions in a GitHub issue, the CurseForge comments, or on my Discord Server.
 Please keep your suggestions somewhat Minecraft-y, e.g. no blood.
 Please also try not to suggest things that multiple other mods implement, such as rain ripples.
+
+**Q:** The mod isn't working/no particles are appearing.
+<br>
+**A:**  Check your Video Settings to make sure that the Particles setting is not set to minimal
