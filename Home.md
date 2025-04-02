@@ -9,8 +9,7 @@
 [![Discord Invite](https://img.shields.io/badge/Discord-Einstein%27s%20Lab-blue?style=for-the-badge&logo=discord)](https://discord.gg/gSsaFAvrBM)
 <br><br>
 Adding many new subtle details through particles and a few sounds. All of which can be toggled and some can be further
-customized. The mod also comes with built-in particle culling and a particle render distance. This mod was designed to
-be mainly client-sided, but there are a few features that require server access to work.
+customized. The mod also comes with built-in particle culling and a particle render distance. This mod was designed to be mainly client-sided, but there are a few features that require server access to work, see FAQ for more details.
 
 ---
 
@@ -21,9 +20,11 @@ be mainly client-sided, but there are a few features that require server access 
 **A:** Yes, all features can be disabled in the config menu.
 If you find that a feature/change cannot be disabled please report it as a bug
 
-**Q:** Can vanilla clients or clients without the mod join if the mod is installed on the server?
+**Q:** What game environment does the mod run in?
 <br>
-**A:** Yes, the mod does not need to be installed on the client to join
+**A:** The mod was designed to run client side, however, there are some extra features and details that only work if the mod is also installed on the server. If installed on the server all clients will need the mod installed to join, including LAN servers
+<br>
+Note: Forge 1.20.1 does NOT support the mod running client side only.
 
 **Q:** Does this mod work with Fancy Block Particles, Particle Core, Visuality, or Particular?
 <br>
